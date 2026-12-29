@@ -1,0 +1,62 @@
+[
+ {
+  "file": "01-text-a.pdf",
+  "name": "A-1007 플랜지 허브.pdf",
+  "expect": "passed"
+ },
+ {
+  "file": "02-text-b.pdf",
+  "name": "BH301581013 FLANGE HUB.pdf",
+  "expect": "passed"
+ },
+ {
+  "file": "03-duplicate.pdf",
+  "name": "A-1007 플랜지 허브 (재수신).pdf",
+  "expect": "duplicate"
+ },
+ {
+  "file": "04-outlined.pdf",
+  "name": "BH303581039 BEARING COVER.pdf",
+  "expect": "passed"
+ },
+ {
+  "file": "05-scan.pdf",
+  "name": "A-1014 커플링 허브 스캔.pdf",
+  "expect": "passed"
+ },
+ {
+  "file": "06-lowres.pdf",
+  "name": "A-1028 구동축 팩스본.pdf",
+  "expect": "resupply"
+ },
+ {
+  "file": "07-blur.pdf",
+  "name": "A-1035 배관 커플링 흐림.pdf",
+  "expect": "resupply"
+ },
+ {
+  "file": "08-rotated.pdf",
+  "name": "A-1049 고정 브래킷 회전.pdf",
+  "expect": "fix"
+ },
+ {
+  "file": "09-cropped.jpg",
+  "name": "A-1056 센서 플레이트 잘림.jpg",
+  "expect": "resupply"
+ },
+ {
+  "file": "10-encrypted.pdf",
+  "name": "C-7709 플랜지 허브 암호.pdf",
+  "expect": "resupply"
+ },
+ {
+  "file": "11-corrupt.pdf",
+  "name": "A-1042 아이들러 축 손상.pdf",
+  "expect": "resupply"
+ },
+ {
+  "file": "12-image.jpg",
+  "name": "BH304581052 DRIVE SHAFT.jpg",
+  "expect": "passed"
+ }
+]

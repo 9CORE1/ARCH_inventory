@@ -1,0 +1,6 @@
+문자 인식 모델 (Apache License 2.0)
+- det.onnx: PaddlePaddle/PP-OCRv5_mobile_det_onnx
+- rec-korean.onnx, rec-korean.json: PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx
+출처: https://huggingface.co/PaddlePaddle  /  저작권: PaddlePaddle Authors
+라이선스 전문: https://www.apache.org/licenses/LICENSE-2.0
+모델 파일은 수정하지 않았고, rec-korean.json은 원본 설정의 문자표만 옮긴 것이다.
