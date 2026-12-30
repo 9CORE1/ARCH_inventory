@@ -1,0 +1,6522 @@
+[
+ {
+  "id": "P01_A",
+  "part": "P01",
+  "style": "A",
+  "drawing_no": "A-1007",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "플랜지 허브",
+    "FLANGE HUB"
+   ],
+   "od": 120,
+   "hub": 70,
+   "bore": 40,
+   "length": 80,
+   "thick": 14,
+   "n": 6,
+   "hole": 14,
+   "pcd": 95,
+   "bore_tol": "H7",
+   "material": "S45C",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "6-Ø14",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41199,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 95",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41559,
+     0.22286
+    ]
+   },
+   {
+    "text": "80",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63603,
+     0.60131,
+     0.64477,
+     0.61095
+    ]
+   },
+   {
+    "text": "14",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56658,
+     0.20131,
+     0.57533,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø120",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38866,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø40 H7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.73662,
+     0.38362,
+     0.74343,
+     0.42048
+    ]
+   },
+   {
+    "text": "Ø70",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.75682,
+     0.39222,
+     0.76364,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "플랜지 허브",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1007",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "S45C",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7393,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P01_B",
+  "part": "P01",
+  "style": "B",
+  "drawing_no": "BH301581013",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "플랜지 허브",
+    "FLANGE HUB"
+   ],
+   "od": 120,
+   "hub": 70,
+   "bore": 40,
+   "length": 80,
+   "thick": 14,
+   "n": 6,
+   "hole": 14,
+   "pcd": 95,
+   "bore_tol": "H7",
+   "material": "S45C",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "6xØ14",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.15131,
+     0.88443,
+     0.16095
+    ]
+   },
+   {
+    "text": "P.C.D 95",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.1656,
+     0.89135,
+     0.17524
+    ]
+   },
+   {
+    "text": "80",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.26566,
+     0.55369,
+     0.2744,
+     0.56333
+    ]
+   },
+   {
+    "text": "14",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.3351,
+     0.15369,
+     0.34385,
+     0.16333
+    ]
+   },
+   {
+    "text": "Ø120",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15412,
+     0.34104,
+     0.16094,
+     0.36762
+    ]
+   },
+   {
+    "text": "Ø40 H7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.36625,
+     0.336,
+     0.37306,
+     0.37286
+    ]
+   },
+   {
+    "text": "Ø70",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38645,
+     0.3446,
+     0.39327,
+     0.365
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH301581013",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "FLANGE HUB",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.8885,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "S45C",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.85715,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P02_A",
+  "part": "P02",
+  "style": "A",
+  "drawing_no": "A-1014",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "커플링 허브",
+    "COUPLING HUB"
+   ],
+   "od": 160,
+   "hub": 90,
+   "bore": 55,
+   "length": 95,
+   "thick": 20,
+   "n": 8,
+   "hole": 10,
+   "pcd": 130,
+   "bore_tol": "+0.03 0",
+   "material": "SCM440",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "8-Ø10",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41199,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 130",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41997,
+     0.22286
+    ]
+   },
+   {
+    "text": "95",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.62682,
+     0.60131,
+     0.63556,
+     0.61095
+    ]
+   },
+   {
+    "text": "20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56763,
+     0.20131,
+     0.57638,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø160",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38866,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø55 +0.03 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7182,
+     0.37296,
+     0.72502,
+     0.43357
+    ]
+   },
+   {
+    "text": "Ø90",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7384,
+     0.39222,
+     0.74522,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "커플링 허브",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1014",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.75256,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P02_B",
+  "part": "P02",
+  "style": "B",
+  "drawing_no": "BH302581026",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "커플링 허브",
+    "COUPLING HUB"
+   ],
+   "od": 160,
+   "hub": 90,
+   "bore": 55,
+   "length": 95,
+   "thick": 20,
+   "n": 8,
+   "hole": 10,
+   "pcd": 130,
+   "bore_tol": "+0.03 0",
+   "material": "SCM440",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "8xØ10",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.15131,
+     0.88443,
+     0.16095
+    ]
+   },
+   {
+    "text": "P.C.D 130",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.1656,
+     0.89572,
+     0.17524
+    ]
+   },
+   {
+    "text": "95",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.25645,
+     0.55369,
+     0.26519,
+     0.56333
+    ]
+   },
+   {
+    "text": "20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.31564,
+     0.15369,
+     0.32438,
+     0.16333
+    ]
+   },
+   {
+    "text": "Ø160",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15412,
+     0.34104,
+     0.16094,
+     0.36762
+    ]
+   },
+   {
+    "text": "Ø55 +0.03 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.34783,
+     0.32534,
+     0.35465,
+     0.38595
+    ]
+   },
+   {
+    "text": "Ø90",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.36803,
+     0.3446,
+     0.37485,
+     0.365
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH302581026",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "COUPLING HUB",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.89859,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.8704,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P03_A",
+  "part": "P03",
+  "style": "A",
+  "drawing_no": "A-1021",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "베어링 커버",
+    "BEARING COVER"
+   ],
+   "od": 100,
+   "hub": 60,
+   "bore": 25,
+   "length": 30,
+   "thick": 12,
+   "n": 4,
+   "hole": 9,
+   "pcd": 82,
+   "bore_tol": "H8",
+   "material": "AL6061",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "4-Ø9",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.40761,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 82",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41559,
+     0.22286
+    ]
+   },
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.58973,
+     0.60131,
+     0.59848,
+     0.61095
+    ]
+   },
+   {
+    "text": "12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.567,
+     0.20131,
+     0.57575,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø100",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38866,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø25 H8",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64402,
+     0.38362,
+     0.65084,
+     0.42048
+    ]
+   },
+   {
+    "text": "Ø60",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.66423,
+     0.39222,
+     0.67104,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "베어링 커버",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1021",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "AL6061",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74945,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P03_B",
+  "part": "P03",
+  "style": "B",
+  "drawing_no": "BH303581039",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "베어링 커버",
+    "BEARING COVER"
+   ],
+   "od": 100,
+   "hub": 60,
+   "bore": 25,
+   "length": 30,
+   "thick": 12,
+   "n": 4,
+   "hole": 9,
+   "pcd": 82,
+   "bore_tol": "H8",
+   "material": "AL6061",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "4xØ9",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.15131,
+     0.88006,
+     0.16095
+    ]
+   },
+   {
+    "text": "P.C.D 82",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.1656,
+     0.89135,
+     0.17524
+    ]
+   },
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.21936,
+     0.55369,
+     0.2281,
+     0.56333
+    ]
+   },
+   {
+    "text": "12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.24209,
+     0.15369,
+     0.25083,
+     0.16333
+    ]
+   },
+   {
+    "text": "Ø100",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15412,
+     0.34104,
+     0.16094,
+     0.36762
+    ]
+   },
+   {
+    "text": "Ø25 H8",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27365,
+     0.336,
+     0.28047,
+     0.37286
+    ]
+   },
+   {
+    "text": "Ø60",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29386,
+     0.3446,
+     0.30067,
+     0.365
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH303581039",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "BEARING COVER",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.9032,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "AL6061",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.8673,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P04_A",
+  "part": "P04",
+  "style": "A",
+  "drawing_no": "A-1028",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "구동축",
+    "DRIVE SHAFT"
+   ],
+   "seg": [
+    [
+     30,
+     40
+    ],
+    [
+     45,
+     90
+    ],
+    [
+     35,
+     50
+    ]
+   ],
+   "thread": "M20x1.5",
+   "tol": "h6",
+   "material": "SCM440"
+  },
+  "texts": [
+   {
+    "text": "40",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49386,
+     0.49119,
+     0.50261,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49925,
+     0.30905,
+     0.51367,
+     0.31869
+    ]
+   },
+   {
+    "text": "90",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63369,
+     0.49119,
+     0.64243,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø45 h6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63908,
+     0.29,
+     0.66426,
+     0.29964
+    ]
+   },
+   {
+    "text": "50",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.78427,
+     0.49119,
+     0.79301,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø35",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.78966,
+     0.30905,
+     0.80408,
+     0.31869
+    ]
+   },
+   {
+    "text": "180",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64259,
+     0.51976,
+     0.65571,
+     0.5294
+    ]
+   },
+   {
+    "text": "M20x1.5",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.43439,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "구동축",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.74259,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1028",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.75256,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P04_B",
+  "part": "P04",
+  "style": "B",
+  "drawing_no": "BH304581052",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "구동축",
+    "DRIVE SHAFT"
+   ],
+   "seg": [
+    [
+     30,
+     40
+    ],
+    [
+     45,
+     90
+    ],
+    [
+     35,
+     50
+    ]
+   ],
+   "thread": "M20x1.5",
+   "tol": "h6",
+   "material": "SCM440"
+  },
+  "texts": [
+   {
+    "text": "50",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.13425,
+     0.44357,
+     0.14299,
+     0.45321
+    ]
+   },
+   {
+    "text": "Ø35",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.13964,
+     0.26143,
+     0.15406,
+     0.27107
+    ]
+   },
+   {
+    "text": "90",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.28483,
+     0.44357,
+     0.29357,
+     0.45321
+    ]
+   },
+   {
+    "text": "Ø45 h6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29022,
+     0.24238,
+     0.3154,
+     0.25202
+    ]
+   },
+   {
+    "text": "40",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.42465,
+     0.44357,
+     0.4334,
+     0.45321
+    ]
+   },
+   {
+    "text": "Ø30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.43004,
+     0.26143,
+     0.44446,
+     0.27107
+    ]
+   },
+   {
+    "text": "180",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27222,
+     0.47214,
+     0.28534,
+     0.48179
+    ]
+   },
+   {
+    "text": "M20x1.5",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49663,
+     0.39179,
+     0.52698,
+     0.40143
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH304581052",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "DRIVE SHAFT",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.88855,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.8704,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P05_A",
+  "part": "P05",
+  "style": "A",
+  "drawing_no": "A-1035",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "배관 커플링",
+    "PIPE COUPLING"
+   ],
+   "seg": [
+    [
+     20,
+     14
+    ],
+    [
+     28,
+     26
+    ],
+    [
+     23,
+     20
+    ]
+   ],
+   "thread": "M23x1.5",
+   "tol": "+0.1 0",
+   "material": "SUS316L"
+  },
+  "texts": [
+   {
+    "text": "14",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49602,
+     0.55052,
+     0.50476,
+     0.56016
+    ]
+   },
+   {
+    "text": "Ø20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.5014,
+     0.24972,
+     0.51583,
+     0.25937
+    ]
+   },
+   {
+    "text": "26",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.62508,
+     0.55052,
+     0.63383,
+     0.56016
+    ]
+   },
+   {
+    "text": "Ø28 +0.1 0",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63047,
+     0.23067,
+     0.66896,
+     0.24032
+    ]
+   },
+   {
+    "text": "20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.77351,
+     0.55052,
+     0.78226,
+     0.56016
+    ]
+   },
+   {
+    "text": "Ø23",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7789,
+     0.24972,
+     0.79332,
+     0.25937
+    ]
+   },
+   {
+    "text": "60",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64444,
+     0.57909,
+     0.65319,
+     0.58873
+    ]
+   },
+   {
+    "text": "M23x1.5",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.43439,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "배관 커플링",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1035",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SUS316L",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.75353,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P05_B",
+  "part": "P05",
+  "style": "B",
+  "drawing_no": "BH305581065",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "배관 커플링",
+    "PIPE COUPLING"
+   ],
+   "seg": [
+    [
+     20,
+     14
+    ],
+    [
+     28,
+     26
+    ],
+    [
+     23,
+     20
+    ]
+   ],
+   "thread": "M23x1.5",
+   "tol": "+0.1 0",
+   "material": "SUS316L"
+  },
+  "texts": [
+   {
+    "text": "20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.14501,
+     0.5029,
+     0.15375,
+     0.51254
+    ]
+   },
+   {
+    "text": "Ø23",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15039,
+     0.2021,
+     0.16482,
+     0.21175
+    ]
+   },
+   {
+    "text": "26",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29343,
+     0.5029,
+     0.30218,
+     0.51254
+    ]
+   },
+   {
+    "text": "Ø28 +0.1 0",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29882,
+     0.18306,
+     0.33731,
+     0.1927
+    ]
+   },
+   {
+    "text": "14",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.4225,
+     0.5029,
+     0.43125,
+     0.51254
+    ]
+   },
+   {
+    "text": "Ø20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.42789,
+     0.2021,
+     0.44231,
+     0.21175
+    ]
+   },
+   {
+    "text": "60",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27407,
+     0.53147,
+     0.28282,
+     0.54111
+    ]
+   },
+   {
+    "text": "M23x1.5",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49663,
+     0.39179,
+     0.52698,
+     0.40143
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH305581065",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "PIPE COUPLING",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.89785,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "SUS316L",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.87137,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P06_A",
+  "part": "P06",
+  "style": "A",
+  "drawing_no": "A-1042",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "아이들러 축",
+    "IDLER SHAFT"
+   ],
+   "seg": [
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     40,
+     12
+    ],
+    [
+     30,
+     60
+    ]
+   ],
+   "thread": "M16x2",
+   "tol": "h7",
+   "material": "S45C"
+  },
+  "texts": [
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49484,
+     0.50571,
+     0.50359,
+     0.51535
+    ]
+   },
+   {
+    "text": "Ø25",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.50023,
+     0.29453,
+     0.51465,
+     0.30417
+    ]
+   },
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.58284,
+     0.50571,
+     0.59159,
+     0.51535
+    ]
+   },
+   {
+    "text": "Ø25",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.58823,
+     0.27548,
+     0.60265,
+     0.28512
+    ]
+   },
+   {
+    "text": "12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64444,
+     0.50571,
+     0.65319,
+     0.51535
+    ]
+   },
+   {
+    "text": "Ø40 h7",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64983,
+     0.29453,
+     0.67502,
+     0.30417
+    ]
+   },
+   {
+    "text": "60",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.75005,
+     0.50571,
+     0.75879,
+     0.51535
+    ]
+   },
+   {
+    "text": "Ø30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.75543,
+     0.27548,
+     0.76986,
+     0.28512
+    ]
+   },
+   {
+    "text": "132",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64259,
+     0.53428,
+     0.65571,
+     0.54392
+    ]
+   },
+   {
+    "text": "M16x2",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.42783,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "아이들러 축",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1042",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "S45C",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7393,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P06_B",
+  "part": "P06",
+  "style": "B",
+  "drawing_no": "BH306581078",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "아이들러 축",
+    "IDLER SHAFT"
+   ],
+   "seg": [
+    [
+     25,
+     30
+    ],
+    [
+     25,
+     30
+    ],
+    [
+     40,
+     12
+    ],
+    [
+     30,
+     60
+    ]
+   ],
+   "thread": "M16x2",
+   "tol": "h7",
+   "material": "S45C"
+  },
+  "texts": [
+   {
+    "text": "60",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.16847,
+     0.45809,
+     0.17722,
+     0.46773
+    ]
+   },
+   {
+    "text": "Ø30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.17386,
+     0.24691,
+     0.18828,
+     0.25655
+    ]
+   },
+   {
+    "text": "12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27407,
+     0.45809,
+     0.28282,
+     0.46773
+    ]
+   },
+   {
+    "text": "Ø40 h7",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27946,
+     0.22786,
+     0.30465,
+     0.2375
+    ]
+   },
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.33567,
+     0.45809,
+     0.34442,
+     0.46773
+    ]
+   },
+   {
+    "text": "Ø25",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.34106,
+     0.24691,
+     0.35548,
+     0.25655
+    ]
+   },
+   {
+    "text": "30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.42368,
+     0.45809,
+     0.43242,
+     0.46773
+    ]
+   },
+   {
+    "text": "Ø25",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.42906,
+     0.22786,
+     0.44349,
+     0.2375
+    ]
+   },
+   {
+    "text": "132",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27222,
+     0.48666,
+     0.28534,
+     0.49631
+    ]
+   },
+   {
+    "text": "M16x2",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49663,
+     0.39179,
+     0.52042,
+     0.40143
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH306581078",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "IDLER SHAFT",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.88702,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "S45C",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.85715,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P07_A",
+  "part": "P07",
+  "style": "A",
+  "drawing_no": "A-1049",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "고정 브래킷",
+    "FIX BRACKET"
+   ],
+   "w": 150,
+   "h": 90,
+   "thick": 10,
+   "nx": 2,
+   "ny": 2,
+   "hole": 11,
+   "slot": null,
+   "material": "SS400",
+   "tol": "±0.1"
+  },
+  "texts": [
+   {
+    "text": "4-Ø11",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38721,
+     0.27512,
+     0.40862,
+     0.28476
+    ]
+   },
+   {
+    "text": "150 ±0.1",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23771,
+     0.52988,
+     0.26787,
+     0.53952
+    ]
+   },
+   {
+    "text": "90 ±0.1",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.09857,
+     0.38663,
+     0.10539,
+     0.4231
+    ]
+   },
+   {
+    "text": "t10",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.55842,
+     0.26798,
+     0.56978,
+     0.27762
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "고정 브래킷",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1049",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SS400",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74333,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P07_B",
+  "part": "P07",
+  "style": "B",
+  "drawing_no": "BH307581091",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "고정 브래킷",
+    "FIX BRACKET"
+   ],
+   "w": 150,
+   "h": 90,
+   "thick": 10,
+   "nx": 2,
+   "ny": 2,
+   "hole": 11,
+   "slot": null,
+   "material": "SS400",
+   "tol": "±0.1"
+  },
+  "texts": [
+   {
+    "text": "4xØ11",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.85859,
+     0.2275,
+     0.88106,
+     0.23714
+    ]
+   },
+   {
+    "text": "150 ±0.1",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.70909,
+     0.48226,
+     0.73925,
+     0.4919
+    ]
+   },
+   {
+    "text": "90 ±0.1",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56995,
+     0.33901,
+     0.57677,
+     0.37548
+    ]
+   },
+   {
+    "text": "t10",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.18805,
+     0.22036,
+     0.19941,
+     0.23
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH307581091",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "FIX BRACKET",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.88788,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "SS400",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.86118,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P08_A",
+  "part": "P08",
+  "style": "A",
+  "drawing_no": "A-1056",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "센서 플레이트",
+    "SENSOR PLATE"
+   ],
+   "w": 110,
+   "h": 110,
+   "thick": 6,
+   "nx": 3,
+   "ny": 3,
+   "hole": 7,
+   "slot": [
+    40,
+    12
+   ],
+   "material": "AL5052",
+   "tol": "±0.05"
+  },
+  "texts": [
+   {
+    "text": "40x12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23232,
+     0.36992,
+     0.25349,
+     0.37957
+    ]
+   },
+   {
+    "text": "8-Ø7",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38721,
+     0.20369,
+     0.40425,
+     0.21333
+    ]
+   },
+   {
+    "text": "110 ±0.05",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23586,
+     0.60131,
+     0.27039,
+     0.61095
+    ]
+   },
+   {
+    "text": "110 ±0.05",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.09857,
+     0.3795,
+     0.10539,
+     0.42833
+    ]
+   },
+   {
+    "text": "t6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.55874,
+     0.19655,
+     0.56573,
+     0.20619
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "센서 플레이트",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76869,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "A-1056",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90837,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "AL5052",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74945,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P08_B",
+  "part": "P08",
+  "style": "B",
+  "drawing_no": "BH308581104",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "센서 플레이트",
+    "SENSOR PLATE"
+   ],
+   "w": 110,
+   "h": 110,
+   "thick": 6,
+   "nx": 3,
+   "ny": 3,
+   "hole": 7,
+   "slot": [
+    40,
+    12
+   ],
+   "material": "AL5052",
+   "tol": "±0.05"
+  },
+  "texts": [
+   {
+    "text": "40x12",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7037,
+     0.32231,
+     0.72487,
+     0.33195
+    ]
+   },
+   {
+    "text": "8xØ7",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.85859,
+     0.15607,
+     0.87669,
+     0.16571
+    ]
+   },
+   {
+    "text": "110 ±0.05",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.70724,
+     0.55369,
+     0.74177,
+     0.56333
+    ]
+   },
+   {
+    "text": "110 ±0.05",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56995,
+     0.33188,
+     0.57677,
+     0.38071
+    ]
+   },
+   {
+    "text": "t6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.18837,
+     0.14893,
+     0.19536,
+     0.15857
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.06427,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.13928,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.19729,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.7788,
+     0.9631
+    ]
+   },
+   {
+    "text": "BH308581104",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.89383,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76522,
+     0.9369
+    ]
+   },
+   {
+    "text": "SENSOR PLATE",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.89555,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.78025,
+     0.91071
+    ]
+   },
+   {
+    "text": "AL5052",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.8673,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76387,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.8418,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76432,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.85199,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.7689,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84945,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P01N_A",
+  "part": "P01N",
+  "style": "A",
+  "drawing_no": "C-7709",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "플랜지 허브",
+    "FLANGE HUB"
+   ],
+   "od": 120,
+   "hub": 70,
+   "bore": 40,
+   "length": 80,
+   "thick": 14,
+   "n": 6,
+   "hole": 12,
+   "pcd": 95,
+   "bore_tol": "H7",
+   "material": "S45C",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "6-Ø12",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41199,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 95",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41559,
+     0.22286
+    ]
+   },
+   {
+    "text": "80",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63603,
+     0.60131,
+     0.64477,
+     0.61095
+    ]
+   },
+   {
+    "text": "14",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56658,
+     0.20131,
+     0.57533,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø120",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38866,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø40 H7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.73662,
+     0.38362,
+     0.74343,
+     0.42048
+    ]
+   },
+   {
+    "text": "Ø70",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.75682,
+     0.39222,
+     0.76364,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "플랜지 허브",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "C-7709",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.9079,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "S45C",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7393,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P02N_A",
+  "part": "P02N",
+  "style": "A",
+  "drawing_no": "C-7718",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "커플링 허브",
+    "COUPLING HUB"
+   ],
+   "od": 160,
+   "hub": 90,
+   "bore": 55,
+   "length": 95,
+   "thick": 20,
+   "n": 6,
+   "hole": 10,
+   "pcd": 130,
+   "bore_tol": "+0.03 0",
+   "material": "SCM440",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "6-Ø10",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41199,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 130",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41997,
+     0.22286
+    ]
+   },
+   {
+    "text": "95",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.62682,
+     0.60131,
+     0.63556,
+     0.61095
+    ]
+   },
+   {
+    "text": "20",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56763,
+     0.20131,
+     0.57638,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø160",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38866,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø55 +0.03 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7182,
+     0.37296,
+     0.72502,
+     0.43357
+    ]
+   },
+   {
+    "text": "Ø90",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.7384,
+     0.39222,
+     0.74522,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "커플링 허브",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "C-7718",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.9079,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.75256,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P04N_A",
+  "part": "P04N",
+  "style": "A",
+  "drawing_no": "C-7727",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "구동축",
+    "DRIVE SHAFT"
+   ],
+   "seg": [
+    [
+     30,
+     40
+    ],
+    [
+     45,
+     90
+    ],
+    [
+     35,
+     50
+    ]
+   ],
+   "thread": "M20x2.5",
+   "tol": "h6",
+   "material": "SCM440"
+  },
+  "texts": [
+   {
+    "text": "40",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49386,
+     0.49119,
+     0.50261,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø30",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49925,
+     0.30905,
+     0.51367,
+     0.31869
+    ]
+   },
+   {
+    "text": "90",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63369,
+     0.49119,
+     0.64243,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø45 h6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.63908,
+     0.29,
+     0.66426,
+     0.29964
+    ]
+   },
+   {
+    "text": "50",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.78427,
+     0.49119,
+     0.79301,
+     0.50083
+    ]
+   },
+   {
+    "text": "Ø35",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.78966,
+     0.30905,
+     0.80408,
+     0.31869
+    ]
+   },
+   {
+    "text": "180",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64259,
+     0.51976,
+     0.65571,
+     0.5294
+    ]
+   },
+   {
+    "text": "M20x2.5",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.43439,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "구동축",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.74259,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "C-7727",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.9079,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SCM440",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.75256,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P07N_A",
+  "part": "P07N",
+  "style": "A",
+  "drawing_no": "C-7736",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "고정 브래킷",
+    "FIX BRACKET"
+   ],
+   "w": 150,
+   "h": 90,
+   "thick": 10,
+   "nx": 2,
+   "ny": 2,
+   "hole": 9,
+   "slot": null,
+   "material": "SUS304",
+   "tol": "±0.1"
+  },
+  "texts": [
+   {
+    "text": "4-Ø9",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38721,
+     0.27512,
+     0.40425,
+     0.28476
+    ]
+   },
+   {
+    "text": "150 ±0.1",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23771,
+     0.52988,
+     0.26787,
+     0.53952
+    ]
+   },
+   {
+    "text": "90 ±0.1",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.09857,
+     0.38663,
+     0.10539,
+     0.4231
+    ]
+   },
+   {
+    "text": "t10",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.55842,
+     0.26798,
+     0.56978,
+     0.27762
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05791,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.14259,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.13967,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06346,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67797,
+     0.9631
+    ]
+   },
+   {
+    "text": "고정 브래킷",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76077,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.8379,
+     0.9631
+    ]
+   },
+   {
+    "text": "C-7736",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.9079,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67797,
+     0.9369
+    ]
+   },
+   {
+    "text": "SUS304",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74945,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.8379,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89154,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67797,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.73414,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.8379,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.88491,
+     0.91238
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+__pycache__/
+.env*
+# 공모전 발표자료와 참가자 가이드는 올리지 않는다.
+/*.pdf
+/docs/guide/**/*.pdf

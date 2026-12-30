@@ -1,0 +1,3926 @@
+[
+ {
+  "id": "H01_A",
+  "part": "H01",
+  "style": "A",
+  "drawing_no": "DK-4231",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "펌프 커버",
+    "PUMP COVER"
+   ],
+   "od": 210,
+   "hub": 105,
+   "bore": 62,
+   "length": 66,
+   "thick": 18,
+   "n": 12,
+   "hole": 13,
+   "pcd": 176,
+   "bore_tol": "G7",
+   "material": "GC250",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "12-Ø13",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41582,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 176",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41582,
+     0.22286
+    ]
+   },
+   {
+    "text": "66",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59153,
+     0.60131,
+     0.59875,
+     0.61095
+    ]
+   },
+   {
+    "text": "18",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56267,
+     0.20131,
+     0.56989,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø210",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38973,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø62 G7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64763,
+     0.38476,
+     0.65445,
+     0.42048
+    ]
+   },
+   {
+    "text": "Ø105",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.66783,
+     0.38973,
+     0.67465,
+     0.41524
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "펌프 커버",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.75673,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "DK-4231",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90825,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "GC250",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7399,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H01_B",
+  "part": "H01",
+  "style": "B",
+  "drawing_no": "NV7021965",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "펌프 커버",
+    "PUMP COVER"
+   ],
+   "od": 210,
+   "hub": 105,
+   "bore": 62,
+   "length": 66,
+   "thick": 18,
+   "n": 12,
+   "hole": 13,
+   "pcd": 176,
+   "bore_tol": "G7",
+   "material": "GC250",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "12xØ13",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.15131,
+     0.88721,
+     0.16095
+    ]
+   },
+   {
+    "text": "P.C.D 176",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.1656,
+     0.89442,
+     0.17524
+    ]
+   },
+   {
+    "text": "66",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.22116,
+     0.55369,
+     0.22838,
+     0.56333
+    ]
+   },
+   {
+    "text": "18",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.25002,
+     0.15369,
+     0.25724,
+     0.16333
+    ]
+   },
+   {
+    "text": "Ø210",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15412,
+     0.34211,
+     0.16094,
+     0.36762
+    ]
+   },
+   {
+    "text": "Ø62 G7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27726,
+     0.33714,
+     0.28408,
+     0.37286
+    ]
+   },
+   {
+    "text": "Ø105",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29746,
+     0.34211,
+     0.30428,
+     0.36762
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.12626,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.18038,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.77189,
+     0.9631
+    ]
+   },
+   {
+    "text": "NV7021965",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.87458,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76587,
+     0.9369
+    ]
+   },
+   {
+    "text": "PUMP COVER",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.87879,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.77489,
+     0.91071
+    ]
+   },
+   {
+    "text": "GC250",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.85774,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76287,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.84091,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76287,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.84512,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.76587,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84933,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H02_A",
+  "part": "H02",
+  "style": "A",
+  "drawing_no": "DK-4262",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "스핀들",
+    "SPINDLE"
+   ],
+   "seg": [
+    [
+     17,
+     22
+    ],
+    [
+     32,
+     75
+    ],
+    [
+     26,
+     33
+    ],
+    [
+     19,
+     28
+    ]
+   ],
+   "thread": "M12x1.25",
+   "tol": "k6",
+   "material": "SKD11"
+  },
+  "texts": [
+   {
+    "text": "22",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.4778,
+     0.47819,
+     0.48501,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø17",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.48319,
+     0.32204,
+     0.49762,
+     0.33169
+    ]
+   },
+   {
+    "text": "75",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59666,
+     0.47819,
+     0.60387,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø32 k6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.60204,
+     0.303,
+     0.6273,
+     0.31264
+    ]
+   },
+   {
+    "text": "33",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.72899,
+     0.47819,
+     0.73621,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø26",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.73438,
+     0.32204,
+     0.74881,
+     0.33169
+    ]
+   },
+   {
+    "text": "28",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.80374,
+     0.47819,
+     0.81095,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø19",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.80913,
+     0.303,
+     0.82356,
+     0.31264
+    ]
+   },
+   {
+    "text": "158",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64259,
+     0.50676,
+     0.65342,
+     0.51641
+    ]
+   },
+   {
+    "text": "M12x1.25",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.4329,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "스핀들",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.74411,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "DK-4262",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90825,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SKD11",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7399,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H02_B",
+  "part": "H02",
+  "style": "B",
+  "drawing_no": "NV7043865",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "스핀들",
+    "SPINDLE"
+   ],
+   "seg": [
+    [
+     17,
+     22
+    ],
+    [
+     32,
+     75
+    ],
+    [
+     26,
+     33
+    ],
+    [
+     19,
+     28
+    ]
+   ],
+   "thread": "M12x1.25",
+   "tol": "k6",
+   "material": "SKD11"
+  },
+  "texts": [
+   {
+    "text": "28",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.11478,
+     0.43057,
+     0.122,
+     0.44022
+    ]
+   },
+   {
+    "text": "Ø19",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.12017,
+     0.27443,
+     0.1346,
+     0.28407
+    ]
+   },
+   {
+    "text": "33",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.18953,
+     0.43057,
+     0.19674,
+     0.44022
+    ]
+   },
+   {
+    "text": "Ø26",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.19491,
+     0.25538,
+     0.20934,
+     0.26502
+    ]
+   },
+   {
+    "text": "75",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.32186,
+     0.43057,
+     0.32908,
+     0.44022
+    ]
+   },
+   {
+    "text": "Ø32 k6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.32725,
+     0.27443,
+     0.3525,
+     0.28407
+    ]
+   },
+   {
+    "text": "22",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.44072,
+     0.43057,
+     0.44793,
+     0.44022
+    ]
+   },
+   {
+    "text": "Ø17",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.44611,
+     0.25538,
+     0.46054,
+     0.26502
+    ]
+   },
+   {
+    "text": "158",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27222,
+     0.45915,
+     0.28304,
+     0.46879
+    ]
+   },
+   {
+    "text": "M12x1.25",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.49663,
+     0.39179,
+     0.52549,
+     0.40143
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.12626,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.18038,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.77189,
+     0.9631
+    ]
+   },
+   {
+    "text": "NV7043865",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.87458,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76587,
+     0.9369
+    ]
+   },
+   {
+    "text": "SPINDLE",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.86616,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.77489,
+     0.91071
+    ]
+   },
+   {
+    "text": "SKD11",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.85774,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76287,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.84091,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76287,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.84512,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.76587,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84933,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H03_A",
+  "part": "H03",
+  "style": "A",
+  "drawing_no": "DK-4293",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "모터 베이스",
+    "MOTOR BASE"
+   ],
+   "w": 240,
+   "h": 135,
+   "thick": 16,
+   "nx": 3,
+   "ny": 2,
+   "hole": 18,
+   "slot": null,
+   "material": "SS275",
+   "tol": "±0.2"
+  },
+  "texts": [
+   {
+    "text": "6-Ø18",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38721,
+     0.28182,
+     0.40885,
+     0.29146
+    ]
+   },
+   {
+    "text": "240 ±0.2",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23771,
+     0.52318,
+     0.27018,
+     0.53283
+    ]
+   },
+   {
+    "text": "135 ±0.2",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.09857,
+     0.3798,
+     0.10539,
+     0.42571
+    ]
+   },
+   {
+    "text": "t16",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.55842,
+     0.27467,
+     0.56924,
+     0.28432
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "모터 베이스",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76515,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "DK-4293",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90825,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SS275",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7399,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H03_B",
+  "part": "H03",
+  "style": "B",
+  "drawing_no": "NV7065765",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "모터 베이스",
+    "MOTOR BASE"
+   ],
+   "w": 240,
+   "h": 135,
+   "thick": 16,
+   "nx": 3,
+   "ny": 2,
+   "hole": 18,
+   "slot": null,
+   "material": "SS275",
+   "tol": "±0.2"
+  },
+  "texts": [
+   {
+    "text": "6xØ18",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.85859,
+     0.2342,
+     0.88023,
+     0.24384
+    ]
+   },
+   {
+    "text": "240 ±0.2",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.70909,
+     0.47557,
+     0.74156,
+     0.48521
+    ]
+   },
+   {
+    "text": "135 ±0.2",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56995,
+     0.33218,
+     0.57677,
+     0.3781
+    ]
+   },
+   {
+    "text": "t16",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.18805,
+     0.22705,
+     0.19887,
+     0.2367
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.12626,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.18038,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.77189,
+     0.9631
+    ]
+   },
+   {
+    "text": "NV7065765",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.87458,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76587,
+     0.9369
+    ]
+   },
+   {
+    "text": "MOTOR BASE",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.87879,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.77489,
+     0.91071
+    ]
+   },
+   {
+    "text": "SS275",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.85774,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76287,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.84091,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76287,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.84512,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.76587,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84933,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H04_A",
+  "part": "H04",
+  "style": "A",
+  "drawing_no": "DK-4324",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "스페이서 링",
+    "SPACER RING"
+   ],
+   "od": 88,
+   "hub": 58,
+   "bore": 36,
+   "length": 27,
+   "thick": 9,
+   "n": 3,
+   "hole": 5,
+   "pcd": 73,
+   "bore_tol": "+0.05 0",
+   "material": "SUS303",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "3-Ø5",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.40861,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 73",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41222,
+     0.22286
+    ]
+   },
+   {
+    "text": "27",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59059,
+     0.60131,
+     0.59781,
+     0.61095
+    ]
+   },
+   {
+    "text": "9",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56662,
+     0.20131,
+     0.57022,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø88",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.39221,
+     0.53131,
+     0.41262
+    ]
+   },
+   {
+    "text": "Ø36 +0.05 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64575,
+     0.37235,
+     0.65256,
+     0.43357
+    ]
+   },
+   {
+    "text": "Ø58",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.66595,
+     0.39221,
+     0.67277,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "스페이서 링",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76515,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "DK-4324",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90825,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SUS303",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74411,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H04_B",
+  "part": "H04",
+  "style": "B",
+  "drawing_no": "NV7087665",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "스페이서 링",
+    "SPACER RING"
+   ],
+   "od": 88,
+   "hub": 58,
+   "bore": 36,
+   "length": 27,
+   "thick": 9,
+   "n": 3,
+   "hole": 5,
+   "pcd": 73,
+   "bore_tol": "+0.05 0",
+   "material": "SUS303",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "3xØ5",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.15131,
+     0.87999,
+     0.16095
+    ]
+   },
+   {
+    "text": "P.C.D 73",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.86195,
+     0.1656,
+     0.89081,
+     0.17524
+    ]
+   },
+   {
+    "text": "27",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.22022,
+     0.55369,
+     0.22744,
+     0.56333
+    ]
+   },
+   {
+    "text": "9",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.2479,
+     0.15369,
+     0.25151,
+     0.16333
+    ]
+   },
+   {
+    "text": "Ø88",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.15412,
+     0.34459,
+     0.16094,
+     0.365
+    ]
+   },
+   {
+    "text": "Ø36 +0.05 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.27537,
+     0.32473,
+     0.28219,
+     0.38595
+    ]
+   },
+   {
+    "text": "Ø58",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.29558,
+     0.34459,
+     0.3024,
+     0.365
+    ]
+   },
+   {
+    "text": "NOTE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. SHARP EDGES TO BE REMOVED",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.12626,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. MATERIAL MUST BE PURCHASED WITH CERTIFICATE",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.18038,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "DWG NO.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.95506,
+     0.77189,
+     0.9631
+    ]
+   },
+   {
+    "text": "NV7087665",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.95351,
+     0.87458,
+     0.96476
+    ]
+   },
+   {
+    "text": "TITLE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.92887,
+     0.76587,
+     0.9369
+    ]
+   },
+   {
+    "text": "SPACER RING",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.92732,
+     0.883,
+     0.93857
+    ]
+   },
+   {
+    "text": "MATERIAL",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.90268,
+     0.77489,
+     0.91071
+    ]
+   },
+   {
+    "text": "SUS303",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.90113,
+     0.86195,
+     0.91238
+    ]
+   },
+   {
+    "text": "REV.",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.87649,
+     0.76287,
+     0.88452
+    ]
+   },
+   {
+    "text": "0",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.87494,
+     0.84091,
+     0.88619
+    ]
+   },
+   {
+    "text": "UNIT",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.8503,
+     0.76287,
+     0.85833
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.84875,
+     0.84512,
+     0.86
+    ]
+   },
+   {
+    "text": "SCALE",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.75084,
+     0.82411,
+     0.76587,
+     0.83214
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.8367,
+     0.82256,
+     0.84933,
+     0.83381
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H01N_A",
+  "part": "H01N",
+  "style": "A",
+  "drawing_no": "EX-877",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "펌프 커버",
+    "PUMP COVER"
+   ],
+   "od": 210,
+   "hub": 105,
+   "bore": 62,
+   "length": 66,
+   "thick": 18,
+   "n": 12,
+   "hole": 11,
+   "pcd": 176,
+   "bore_tol": "G7",
+   "material": "GC250",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "12-Ø11",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.41582,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 176",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41582,
+     0.22286
+    ]
+   },
+   {
+    "text": "66",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59153,
+     0.60131,
+     0.59875,
+     0.61095
+    ]
+   },
+   {
+    "text": "18",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56267,
+     0.20131,
+     0.56989,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø210",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.38973,
+     0.53131,
+     0.41524
+    ]
+   },
+   {
+    "text": "Ø62 G7",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64763,
+     0.38476,
+     0.65445,
+     0.42048
+    ]
+   },
+   {
+    "text": "Ø105",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.66783,
+     0.38973,
+     0.67465,
+     0.41524
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "펌프 커버",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.75673,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "EX-877",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90404,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "GC250",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7399,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H02N_A",
+  "part": "H02N",
+  "style": "A",
+  "drawing_no": "EX-894",
+  "spec": {
+   "kind": "shaft",
+   "name": [
+    "스핀들",
+    "SPINDLE"
+   ],
+   "seg": [
+    [
+     17,
+     22
+    ],
+    [
+     32,
+     75
+    ],
+    [
+     26,
+     33
+    ],
+    [
+     19,
+     28
+    ]
+   ],
+   "thread": "M12x1.75",
+   "tol": "k6",
+   "material": "SKD11"
+  },
+  "texts": [
+   {
+    "text": "22",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.4778,
+     0.47819,
+     0.48501,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø17",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.48319,
+     0.32204,
+     0.49762,
+     0.33169
+    ]
+   },
+   {
+    "text": "75",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59666,
+     0.47819,
+     0.60387,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø32 k6",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.60204,
+     0.303,
+     0.6273,
+     0.31264
+    ]
+   },
+   {
+    "text": "33",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.72899,
+     0.47819,
+     0.73621,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø26",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.73438,
+     0.32204,
+     0.74881,
+     0.33169
+    ]
+   },
+   {
+    "text": "28",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.80374,
+     0.47819,
+     0.81095,
+     0.48784
+    ]
+   },
+   {
+    "text": "Ø19",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.80913,
+     0.303,
+     0.82356,
+     0.31264
+    ]
+   },
+   {
+    "text": "158",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64259,
+     0.50676,
+     0.65342,
+     0.51641
+    ]
+   },
+   {
+    "text": "M12x1.75",
+    "rot": 0,
+    "kind": "thread",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.40404,
+     0.4394,
+     0.4329,
+     0.44905
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "스핀들",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.74411,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "EX-894",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90404,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SKD11",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.7399,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H03N_A",
+  "part": "H03N",
+  "style": "A",
+  "drawing_no": "EX-911",
+  "spec": {
+   "kind": "plate",
+   "name": [
+    "모터 베이스",
+    "MOTOR BASE"
+   ],
+   "w": 240,
+   "h": 135,
+   "thick": 16,
+   "nx": 3,
+   "ny": 2,
+   "hole": 18,
+   "slot": null,
+   "material": "SUS316",
+   "tol": "±0.2"
+  },
+  "texts": [
+   {
+    "text": "6-Ø18",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.38721,
+     0.28182,
+     0.40885,
+     0.29146
+    ]
+   },
+   {
+    "text": "240 ±0.2",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.23771,
+     0.52318,
+     0.27018,
+     0.53283
+    ]
+   },
+   {
+    "text": "135 ±0.2",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.09857,
+     0.3798,
+     0.10539,
+     0.42571
+    ]
+   },
+   {
+    "text": "t16",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.55842,
+     0.27467,
+     0.56924,
+     0.28432
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "모터 베이스",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76515,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "EX-911",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90404,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SUS316",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74411,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ },
+ {
+  "id": "H04N_A",
+  "part": "H04N",
+  "style": "A",
+  "drawing_no": "EX-928",
+  "spec": {
+   "kind": "flange",
+   "name": [
+    "스페이서 링",
+    "SPACER RING"
+   ],
+   "od": 88,
+   "hub": 58,
+   "bore": 36,
+   "length": 27,
+   "thick": 9,
+   "n": 4,
+   "hole": 5,
+   "pcd": 73,
+   "bore_tol": "+0.05 0",
+   "material": "SUS303",
+   "thread": null
+  },
+  "texts": [
+   {
+    "text": "4-Ø5",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.19893,
+     0.40861,
+     0.20857
+    ]
+   },
+   {
+    "text": "PCD 73",
+    "rot": 0,
+    "kind": "hole",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.39057,
+     0.21321,
+     0.41222,
+     0.22286
+    ]
+   },
+   {
+    "text": "27",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.59059,
+     0.60131,
+     0.59781,
+     0.61095
+    ]
+   },
+   {
+    "text": "9",
+    "rot": 0,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.56662,
+     0.20131,
+     0.57022,
+     0.21095
+    ]
+   },
+   {
+    "text": "Ø88",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.52449,
+     0.39221,
+     0.53131,
+     0.41262
+    ]
+   },
+   {
+    "text": "Ø36 +0.05 0",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.64575,
+     0.37235,
+     0.65256,
+     0.43357
+    ]
+   },
+   {
+    "text": "Ø58",
+    "rot": 90,
+    "kind": "dimension",
+    "field": null,
+    "h": 3.0,
+    "bbox": [
+     0.66595,
+     0.39221,
+     0.67277,
+     0.41262
+    ]
+   },
+   {
+    "text": "주기",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 3.5,
+    "bbox": [
+     0.04209,
+     0.84756,
+     0.05892,
+     0.85881
+    ]
+   },
+   {
+    "text": "1. 지시없는 모서리는 C0.5로 면취할 것",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.86935,
+     0.15332,
+     0.87738
+    ]
+   },
+   {
+    "text": "2. 일반공차는 KS B ISO 2768-m 적용",
+    "rot": 0,
+    "kind": "note",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.04209,
+     0.88839,
+     0.1443,
+     0.89643
+    ]
+   },
+   {
+    "text": "Ra 3.2",
+    "rot": 0,
+    "kind": "roughness",
+    "field": null,
+    "h": 3,
+    "bbox": [
+     0.04209,
+     0.92512,
+     0.06373,
+     0.93476
+    ]
+   },
+   {
+    "text": "품명",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.95506,
+     0.67869,
+     0.9631
+    ]
+   },
+   {
+    "text": "스페이서 링",
+    "rot": 0,
+    "kind": "title",
+    "field": "name",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.95351,
+     0.76515,
+     0.96476
+    ]
+   },
+   {
+    "text": "도번",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.95506,
+     0.83862,
+     0.9631
+    ]
+   },
+   {
+    "text": "EX-928",
+    "rot": 0,
+    "kind": "title",
+    "field": "drawing_no",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.95351,
+     0.90404,
+     0.96476
+    ]
+   },
+   {
+    "text": "재질",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.92887,
+     0.67869,
+     0.9369
+    ]
+   },
+   {
+    "text": "SUS303",
+    "rot": 0,
+    "kind": "title",
+    "field": "material",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.92732,
+     0.74411,
+     0.93857
+    ]
+   },
+   {
+    "text": "척도",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.92887,
+     0.83862,
+     0.9369
+    ]
+   },
+   {
+    "text": "1:1",
+    "rot": 0,
+    "kind": "title",
+    "field": "scale",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.92732,
+     0.89141,
+     0.93857
+    ]
+   },
+   {
+    "text": "단위",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.66667,
+     0.90268,
+     0.67869,
+     0.91071
+    ]
+   },
+   {
+    "text": "mm",
+    "rot": 0,
+    "kind": "title",
+    "field": "unit",
+    "h": 3.5,
+    "bbox": [
+     0.71886,
+     0.90113,
+     0.72727,
+     0.91238
+    ]
+   },
+   {
+    "text": "개정",
+    "rot": 0,
+    "kind": "label",
+    "field": null,
+    "h": 2.5,
+    "bbox": [
+     0.8266,
+     0.90268,
+     0.83862,
+     0.91071
+    ]
+   },
+   {
+    "text": "A",
+    "rot": 0,
+    "kind": "title",
+    "field": "revision",
+    "h": 3.5,
+    "bbox": [
+     0.87879,
+     0.90113,
+     0.883,
+     0.91238
+    ]
+   }
+  ]
+ }
+]
